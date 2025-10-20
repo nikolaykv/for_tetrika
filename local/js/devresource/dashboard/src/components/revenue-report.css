@@ -1,0 +1,7 @@
+#daily-report .jexcel > tbody > tr > td.readonly {
+    color: #333;
+}
+#revenue-report table.jexcel {
+    table-layout: auto;
+    width: 100%;
+}

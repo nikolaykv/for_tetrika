@@ -1,0 +1,64 @@
+.table-plan {
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 20px;
+    border-spacing: 0;
+    height: 221px;
+}
+
+.table-plan > thead > tr > th,
+.table-plan > tbody > tr > td {
+    padding: 8px;
+    line-height: 1.42857143;
+}
+
+.table-plan > tbody > tr > td {
+    border-top: 1px solid #ddd;
+    position: relative;
+}
+
+.table-plan-container .pagination {
+    margin: 0 auto 1em auto;
+    justify-content: space-between;
+    width: 23%;
+    display: flex;
+}
+
+.table-plan-container .pagination button {
+    background: none;
+    border: none;
+}
+
+.table-plan-container .pagination a,
+.table-plan-container .pagination button {
+    color: black;
+    padding: 8px 16px;
+    text-decoration: none;
+    transition: background-color .3s;
+    border-radius: 3px;
+}
+.table-plan-container .pagination a:hover,
+.table-plan-container .pagination button:hover {
+    cursor: pointer;
+}
+
+.table-plan-container .pagination button:disabled,
+.table-plan-container .pagination button[disabled] {
+    opacity: .4;
+}
+
+.table-plan-container .pagination a.active,
+.table-plan-container .pagination .active {
+    background-color: dodgerblue;
+    color: white;
+}
+
+.table-plan-container .pagination a:hover:not(.active),
+.table-plan-container .pagination button:hover:not(.active) {
+    background-color: #ddd;
+}
+
+.table-plan-container .pagination button:hover:disabled,
+.table-plan-container .pagination button:hover[disabled] {
+    background: none;
+}

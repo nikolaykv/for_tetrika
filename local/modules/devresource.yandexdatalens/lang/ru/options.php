@@ -1,0 +1,5 @@
+<?php defined("B_PROLOG_INCLUDED") || die;
+
+$MESS["DEVRESOURCE_YD_MODULE_OPTIONS_TAB_NAME"] = "Настройки";
+$MESS["DEVRESOURCE_YD_MODULE_OPTIONS_TAB_TITLE"] = "Настройка параметров модуля";
+$MESS["DEVRESOURCE_YD_MODULE_OPTIONS_USER_RIGHTS_FIELD_NAME_TITLE"] = "Пользователи";

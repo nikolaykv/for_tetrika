@@ -1,0 +1,78 @@
+ul.tabs-links-container {
+    padding: 0;
+    margin: 0 auto 3em auto;
+    display: flex;
+    width: 50%;
+    justify-content: center;
+}
+
+ul.tabs-links-container li {
+    display: block;
+    width: calc(100% / 3 - 10px);
+    text-align: center;
+    padding: 5px;
+    position: relative;
+}
+
+ul.tabs-links-container li:after {
+    content: "|";
+    color: #606060;
+    position: absolute;
+    right: -10px;
+    top: 10px
+}
+
+ul.tabs-links-container li:last-child:after {
+    content: none;
+}
+
+ul.tabs-links-container li a {
+    width: 100%;
+    color: #9d999d;
+    text-transform: uppercase;
+    display: block;
+    font-weight: 500;
+    letter-spacing: 1px;
+    padding: 5px;
+    position: relative;
+    text-decoration: none;
+}
+
+ul.tabs-links-container li.is-active a,
+ul.tabs-links-container li a:hover {
+    color: #feb386;
+}
+
+ul.tabs-links-container li a:after,
+ul.tabs-links-container li a:before {
+    content: "";
+    position: absolute;
+    height: 4px;
+    right: 50%;
+    bottom: -10px;
+    left: 50%;
+    background: #feb386;
+    transition: .6s;
+    width: 0;
+}
+
+ul.tabs-links-container li a:hover {
+    transition: color .6s;
+}
+
+ul.tabs-links-container li a:hover:before,
+ul.tabs-links-container li.is-active a:before {
+    left: 20px;
+}
+
+ul.tabs-links-container li a:hover:after,
+ul.tabs-links-container li.is-active a:after {
+    right: 20px;
+}
+
+ul.tabs-links-container li a:hover:before,
+ul.tabs-links-container li.is-active a:before,
+ul.tabs-links-container li.is-active a:after,
+ul.tabs-links-container li a:hover:after {
+    width: 45%;
+}

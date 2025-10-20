@@ -1,0 +1,8 @@
+{
+  "name": "devresorce.yandexdatalens",
+  "type": "bitrix-d7-module",
+  "description": "Строит отчеты при помощи Yandex Datalens Editor через API Connection, реализованные в виде контролеров данного модуля через входящие вебхуки Bitrix24. Поддерживает безопасное встраивание объектов.",
+  "require": {
+    "web-token/jwt-framework": "^2.2"
+  }
+}

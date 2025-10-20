@@ -1,0 +1,8 @@
+.calendar-container {
+    width: fit-content;
+    padding: 10px;
+    background: #f3f3f3;
+    border-radius: 10px;
+    position: relative;
+    top: 35px;
+}
